@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/bazinga012-mcp-code-executor-badge.png)](https://mseep.ai/app/bazinga012-mcp-code-executor)
+
 # MCP Code Executor
 [![smithery badge](https://smithery.ai/badge/@bazinga012/mcp_code_executor)](https://smithery.ai/server/@bazinga012/mcp_code_executor)
 
